@@ -1,0 +1,7 @@
+{
+  "name": "NaijaPrice Tracker",
+  "description": "A smart shopping companion that finds and tracks the lowest prices for items on Jumia and Konga using AI-powered search grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
